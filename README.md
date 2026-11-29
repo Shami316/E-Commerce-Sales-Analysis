@@ -35,4 +35,4 @@ E-commerce sales data can be difficult to understand when information is spread 
 Data Cleaning • ETL • Power Query • DAX • Data Modeling • Data Visualization • Dashboard Development • Business Analysis
 
 7. Screenshot and Demos
-Example(https://github.com/Shami316/E-Commerce-Sales-Analysis/blob/main/Ecommerce%20Sales%20Analysis.png)
+Example: ![Dashboard Preview](https://github.com/Shami316/E-Commerce-Sales-Analysis/blob/main/Ecommerce%20Sales%20Analysis.png)
